@@ -2,7 +2,7 @@
 
 *A Full-Stack MERN Application by Scott Dee*
 
-![App Screenshot](Screenshot%202025-10-03%20113245)
+![App Screenshot](./img/Screenshot%202025-10-03%20113245.png)
 
 ## About This Project
 
